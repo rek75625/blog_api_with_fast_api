@@ -1,0 +1,17 @@
+[project]
+name = "blog-api-with-fast-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rek75625", email = "rekhan7562@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+blog-api-with-fast-api = "blog_api_with_fast_api:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
