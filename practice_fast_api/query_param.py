@@ -1,14 +1,8 @@
-""" Query parameters are a powerful way to make your APIs flexible by accepting optional parameters in the URL. Following the official FastAPI tutorial, you'll learn how to handle URL parameters that come after the ? symbol.
+"""
+What are Query Parameters?
 
-By the end of this lesson, you'll understand how to:
-
-Understand what query parameters are and how they work
-Create endpoints that accept optional query parameters
-Set default values for query parameters
-Use type hints for automatic query parameter validation
-Handle both path and query parameters together
-🔍 What are Query Parameters?
-Query parameters are the optional parts of a URL that come after the ? symbol. They're used to modify or filter the response without changing the core endpoint.
+Query parameters are the optional parts of a URL that come after the ? symbol. 
+They're used to modify or filter the response without changing the core endpoint.
 
 Real-World Examples
 You see query parameters everywhere:

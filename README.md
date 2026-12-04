@@ -150,9 +150,7 @@ Mistake 3: Wrong Bracket Style
 # Learn how to handle optional parameters in URLs
 
 from fastapi import FastAPI
-
 app = FastAPI()
-
 fake_items_db = [{"item_name": "Foo"}, {"item_name": "Bar"}, {"item_name": "Baz"}]
 
 # Step 1: Create an endpoint with query parameters
@@ -178,3 +176,47 @@ fake_items_db = [{"item_name": "Foo"}, {"item_name": "Bar"}, {"item_name": "Baz"
 # and {"item_id": item_id} when it was not
 
 # Hint: Mix path parameters {item_id} with query parameters q
+
+---
+
+# Request Body - Following the Official FastAPI Tutorial
+
+# Learn how to handle POST requests with data in the request body
+
+from fastapi import FastAPI
+
+# TODO: Import BaseModel from pydantic
+
+app = FastAPI()
+
+# Step 1: Create a Pydantic model (from official tutorial)
+
+# TODO: Create a class called 'Item' that inherits from BaseModel
+
+# TODO: Add these fields:
+
+# - name: str
+
+# - description: str | None = None
+
+# - price: float
+
+# - tax: float | None = None
+
+# Step 2: Use the model in a POST endpoint
+
+# TODO: Create a POST endpoint at "/items/"
+
+# TODO: Add parameter: item: Item
+
+# TODO: Return the item (FastAPI will serialize it automatically)
+
+# Step 3: Use the model with additional data
+
+# TODO: Create a POST endpoint at "/items/{item_id}"
+
+# TODO: Add path parameter: item_id: int
+
+# TODO: Add body parameter: item: Item
+
+# TODO: Return: {"item_id": item_id, \*\*item.model_dump()}
